@@ -402,7 +402,7 @@ def get_motors_states(port,simple):
         return
     
     motor_ids = {}
-    motor_ids = motors_bus.find_motor_indices(list(range(1, 50)))
+    motor_ids = motors_bus.find_motor_indices(list(range(0, 50)))
 
     motor_states = {}
     
