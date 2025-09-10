@@ -2,7 +2,7 @@
 
 2025-05-08 Update:  
 Added support for dual-arm LeKiwi
-
+2025-09-10 update:
 ## Preface
 
 Compared to the original lerobot, **lerobot_alohamini** significantly enhances debugging capabilities and has been adapted to support the dual-arm version of LeKiwi as well as the upcoming AlohaMini robot hardware.
